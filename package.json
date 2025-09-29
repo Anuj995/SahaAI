@@ -1,0 +1,28 @@
+{
+  "name": "sahai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "openAPI.js",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "deploy": "firebase deploy --only hosting",
+    "clean-build-deploy": "npx rimraf dist && npm run build && npm run deploy"
+  },
+  "dependencies": {
+    "@google-cloud/translate": "^9.2.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "openai": "^5.22.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.344.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.3",
+    "vite": "^5.4.20",
+    "rimraf": "^5.0.1"
+  }
+}
